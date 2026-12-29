@@ -15,6 +15,7 @@ identifiers and attribution are available in the pre-removal Git revision
 ### Changed
 
 - Updated the core, admin, and agent voice dependencies, including compatible AI SDK utilities and security fixes.
+- Synchronized the YAML parser requirement and lockfile.
 
 ## [0.60.123.0] - 2026-10-09
 
