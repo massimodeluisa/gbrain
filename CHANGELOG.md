@@ -14,7 +14,7 @@ identifiers and attribution are available in the pre-removal Git revision
 
 ### Changed
 
-- Updated the core, admin, and agent voice dependencies.
+- Updated the core, admin, and agent voice dependencies, including compatible AI SDK utilities and security fixes.
 
 ## [0.60.123.0] - 2026-10-09
 

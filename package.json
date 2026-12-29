@@ -228,16 +228,18 @@
   "license": "MIT",
   "version": "0.60.123.0",
   "overrides": {
-    "@ai-sdk/provider-utils": "4.0.56",
-    "@hono/node-server": "^2.0.5",
-    "fast-uri": "3.1.8",
-    "body-parser": "^2.3.0",
+    "@ai-sdk/provider-utils": "4.0.69",
+    "@hono/node-server": "^2.1.6",
+    "fast-uri": "3.1.9",
+    "body-parser": "^2.4.0",
     "fast-xml-builder": "^1.1.7",
     "fast-xml-parser": "^5.7.0",
     "form-data": "^4.0.6",
-    "hono": "^4.13.5",
-    "ip-address": "^10.5.1",
-    "qs": "6.16.0",
-    "js-yaml": "^4.3.2"
+    "hono": "^4.13.26",
+    "ip-address": "^10.7.4",
+    "qs": "6.16.1",
+    "js-yaml": "^4.3.2",
+    "cross-spawn": "^7.1.1",
+    "undici": "^6.29.1"
   }
 }
